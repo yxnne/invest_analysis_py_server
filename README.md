@@ -14,7 +14,7 @@ uv sync
 ## 启动开发服务器
 ```bash
 # 方式一：使用 uvicorn 模块启动（推荐）
-uv run -m uvicorn app.main:app --reload --port 8000
+uv run main.py
 
 # 方式二：运行入口脚本
 python main.py

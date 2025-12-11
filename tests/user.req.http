@@ -1,0 +1,16 @@
+@base=http://127.0.0.1:9876
+### Create user
+POST {{base}}/api/v1/users/
+Content-Type: application/json
+
+{
+  "email": "alice@example.com",
+  "full_name": "Alice"
+}
+
+
+### Get user by id
+GET {{base}}/api/v1/users/1
+
+### List users
+GET {{base}}/api/v1/users?limit=10
